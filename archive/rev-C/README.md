@@ -1,6 +1,6 @@
 # Ori 360, prototype C
 
-Open [the tabletop viewer](watch/Ori-height.html) in a browser. It works offline. Drag up or down on the lamp, move the slider or select a preset. Close and reopen the lamp to compare it with the box. The camera, tabletop and 360 × 124 × 64 mm wooden case stay fixed.
+Open [the tabletop viewer](../watch/Ori-height.html) in a browser. It works offline. Drag up or down on the lamp, move the slider or select a preset. Close and reopen the lamp to compare it with the box. The camera, tabletop and 360 × 124 × 64 mm wooden case stay fixed.
 
 | Setting | Rise above case | Wood bottom to cap top | Table to cap top |
 | --- | ---: | ---: | ---: |
@@ -12,8 +12,8 @@ Rise is the displacement of the cap's top face. The 6 mm wood cap is included in
 
 ## Files for the 80% build
 
-- [Tabletop animation](watch/table/Ori-80.mp4) and [open view](watch/table/Ori-80.jpg). Light output and motion are simulations.
-- [Build guide](watch/Ori-C-build.pdf) with an unpowered paper test on page 8. Print at actual size on A4 and check the scale bar.
+- [Tabletop animation](../watch/table/Ori-80.mp4) and [open view](../watch/table/Ori-80.jpg). Light output and motion are simulations.
+- [Build guide](../watch/Ori-C-build.pdf) with an unpowered paper test on page 8. Print at actual size on A4 and check the scale bar.
 - [Open STEP](cad/Ori-open.step), [closed STEP](cad/Ori-closed.step), [exposed linkage](cad/Ori-linkage.step) and [animated Blender scene](cad/Ori-table.blend).
 - [Parts to source](cad/BOM.csv), individual solids in cad/parts, 2D outlines in cad/profiles, and tray coordinates in cad/tray-drill.csv. Use the guide for drilling, tapping and fitting.
 - [Checks](cad/verification.txt) and [travel calculations](cad/travel.csv). The spring and shade sample briefs in cad cover both reference settings.

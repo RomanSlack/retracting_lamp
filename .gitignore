@@ -10,33 +10,23 @@ __pycache__/
 node_modules/
 tmp/
 *.inspect.ndjson
+/build/
+/Ori-*.zip
 
-# Packaged historical downloads live on GitHub Releases.
-/Ori-C-80.zip
-/Ori-F-80.zip
-/rev-B/Ori-360.zip
-
-# Keep only project inputs and reproducible scripts from the work directory.
-/build/*
-!/build/*.woff2
-!/build/parts*.json
-!/build/roomF/
-!/build/room/
-!/build/*.py
-!/build/*.sh
-!/build/book/
-/build/book/*
-!/build/book/*.mjs
-!/build/book/*.py
-!/build/book/links.json
-!/build/sourceG/
-/build/sourceG/*
-!/build/sourceG/artist.py
-!/build/sourceG/scene.py
-!/build/sourceG/mesh.json
-!/build/sourceG/readme.py
-!/build/sourceG/make.py
-!/build/sourceG/sheet.html
-!/build/sourceG/package.py
-/study-90/build/*.log
-/rev-D/logs/
+# Historical downloads and intermediate render files
+/archive/Ori-*.zip
+/archive/rev-B/Ori-360.zip
+/archive/rev-D/logs/
+/archive/study-90/build/*.log
+/archive/build/*
+!/archive/build/*.woff2
+!/archive/build/parts*.json
+!/archive/build/roomF/
+!/archive/build/room/
+!/archive/build/*.py
+!/archive/build/*.sh
+!/archive/build/book/
+/archive/build/book/*
+!/archive/build/book/*.mjs
+!/archive/build/book/*.py
+!/archive/build/book/links.json

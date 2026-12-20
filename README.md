@@ -1,45 +1,50 @@
 # Ori 360
 
-A retractable table lamp in hand-carved black cherry. The design starts with a closed wooden box. Press the square cap and a pleated shade rises from the center, lit from below.
+A lamp that folds into a hand-carved cherry box. Press the brass dot and a column of warm light rises from the lid.
 
-![Ori 360 at its 80% setting, on a wooden table beside a tea cup and books](docs/ori-g-table.jpg)
+![Ori 360 on a table, folding flush into its cherry case and rising again](watch/prototype-G/ori-rise.gif)
 
-**Revision G · 80% rise · Prototype**  
-[Download the CAD and workshop kit](https://github.com/RomanSlack/retracting_lamp/releases/download/ori-g-80/Ori-G-80.zip) · [Print the first two sleeves](https://github.com/RomanSlack/retracting_lamp/releases/download/ori-g-80/Ori-G-first-print.zip) · [Browse the parts list](Ori-G/shopping.csv)
+**Revision G · CAD prototype** &nbsp; / &nbsp; [Workshop kit](https://github.com/RomanSlack/retracting_lamp/releases/download/ori-g-80/Ori-G-80.zip) &nbsp; · &nbsp; [First print](https://github.com/RomanSlack/retracting_lamp/releases/download/ori-g-80/Ori-G-first-print.zip) &nbsp; · &nbsp; [Parts & prices](Ori-G/shopping.csv)
 
-## From box to lamp
+## From 24 arms to 8 sleeves
 
-The cherry case measures **360 × 124 × 64 mm**. The cap travels **236.8 mm**, or 80% of the original 296 mm stroke. The wooden base keeps its full length. Including the feet, the lamp measures 66 mm high when closed and 302.8 mm when open.
+The first challenge was getting **236.8 mm of travel** out of a **64 mm wooden case**. The next was figuring out how many tiny joints someone would have to assemble by hand.
 
-![Closed lamp with a flush square cap, brass center inlay and hand-carving pattern](docs/ori-g-closed.jpg)
+![Two synchronized CAD animations at the same scale. Revision F unfolds crossed metal arms while revision G extends nested sleeves inside one spring.](watch/prototype-G/ori-lifts.gif)
 
-## Inside the lift
+*The same cap, moving the same distance. Both CAD animations use illustrative timing.*
 
-Eight nested sleeves guide the cap. Each sleeve picks up the next one as it rises. A compression spring would supply the lift, and air entering the sealed shade through the tray would slow it down. A magnet under the cap would switch off the two stationary LED strips when the lamp closes.
+**D · 24 arms.** Two banks of six crossed pairs folded flat under the cap. In the [force study](archive/ENGINEERING.md), the spring could run out of lifting force just as the lamp tried to open.
 
-<p align="center">
-  <img width="32%" src="watch/prototype-G/stowed-G.png" alt="Collapsed spring and nested guides below the cap">
-  <img width="32%" src="watch/prototype-G/guide-G.png" alt="Extended telescoping guide surrounded by the spring">
-  <img width="32%" src="watch/prototype-G/lamp-G.png" alt="Extended assembly enclosed by the warm pleated shade">
-</p>
+**F · 20 arms.** Removing a stage and changing the drive geometry helped it start. The [parts list](archive/cad/BOM.csv) still called for 30 pivot screws, 26 short barrels and 26 washers. Each joint had to turn freely without letting the cap wobble.
 
-**What has been tested**  
-The [rigid fit study](Ori-G/study/fit.csv) found no interference at 56 sampled positions. These images are CAD renders. The spring could buckle or bind, and air leakage could change the opening speed. The [engineering notes](Ori-G/ENGINEERING.md) cover the remaining tests for retention, pinch protection, light output and heat.
+**G · 8 sleeves.** The outer sleeve stays on the tray. As the cap rises, each inner sleeve picks up the next at its shoulder. One spring surrounds the stack. The idea is to slow the rise by metering air into the pleated shade through a small hole in the tray.
 
-## Start with a 17 g print
+> **What still needs proving**<br>
+> The rigid parts cleared [56 simulated positions](Ori-G/study/fit.csv). The long spring could buckle or rub, and leaks could let the cap rise too fast. The [bench plan](Ori-G/ENGINEERING.md) covers these risks before any powered or spring-loaded trial.
 
-Print [guide 6](Ori-G/print/guide-6.stl) and [guide 7](Ori-G/print/guide-7.stl) upright in PETG. Check that the smaller sleeve slides under its own weight and stops at **34.33 mm** of travel. Follow the [unpowered test](Ori-G/FIRST-PRINT.md) before buying custom parts. Keep the spring and power disconnected for this check.
+## The box stays the same
 
-| Workshop task | Files |
+![Closed Ori lamp with a flush square cap, a brass center dot and a repeating carved pattern](watch/prototype-G/ori-g-closed.jpg)
+
+The 360 × 124 mm footprint stayed fixed through the height studies. **80%** means 80% of the original 296 mm stroke. Including the feet, the lamp stands **66 mm closed** and **302.8 mm open**.
+
+The plan is to cut the cap from the same piece of black cherry as the body so the grain runs in the same direction. The front pattern has [103 individual cuts](Ori-G/input/carving.csv), each with a marked tip and depth. [Wood selection](Ori-G/README.md#wood) · [Carving template](Ori-G/input/hand-transfer.dxf)
+
+## Start with two sleeves
+
+The first fit check takes about **17 g of PETG**. Print [guide 6](Ori-G/print/guide-6.stl) and [guide 7](Ori-G/print/guide-7.stl) upright. With the spring and power disconnected, check that the smaller sleeve drops under its own weight and stops at 34.33 mm of travel. [Full test procedure](Ori-G/FIRST-PRINT.md)
+
+| Workshop | Revision G files |
 | --- | --- |
-| Inspect the assembly | [Closed STEP](Ori-G/closed.step) · [Raised STEP](Ori-G/raised.step) · [Exposed lift](Ori-G/raised-inside.step) |
-| Print or machine parts | [STLs](Ori-G/print/) · [Individual STEP files](Ori-G/parts/) · [Tray DXF](Ori-G/quote/tray-through-mm.dxf) |
-| Select and carve the cherry | [Wood notes](Ori-G/README.md#wood) · [Uncarved case](Ori-G/parts/case-before-carving.step) · [Transfer pattern](Ori-G/input/hand-transfer.dxf) · [Cut depths](Ori-G/input/carving.csv) |
-| Price the prototype | [Shopping list](Ori-G/shopping.csv) · [Spring, shade and tray briefs](Ori-G/quote/) · [Buying order](Ori-G/README.md#spending-order) |
+| Inspect the lift | [Closed](Ori-G/closed.step) · [Raised](Ori-G/raised.step) · [Exposed](Ori-G/raised-inside.step) |
+| Make the parts | [Printable STLs](Ori-G/print/) · [Machining STEP files](Ori-G/parts/) · [Uncarved case](Ori-G/parts/case-before-carving.step) |
+| Plan purchases | [Shopping list](Ori-G/shopping.csv) · [Quote briefs](Ori-G/quote/) · [Buying order](Ori-G/README.md#spending-order) |
 
-For the interactive shopping sheet, extract the [workshop kit](https://github.com/RomanSlack/retracting_lamp/releases/download/ori-g-80/Ori-G-80.zip) and open `watch/Ori-G-shopping.html` in a browser. Keep the image folder beside it. The sheet includes vendor links, a pack-price calculator and a message for the wood seller.
+For the interactive shopping sheet, extract the [workshop kit](https://github.com/RomanSlack/retracting_lamp/releases/download/ori-g-80/Ori-G-80.zip) and open `watch/Ori-G-shopping.html` in a browser.
 
-## Rebuild the CAD
+<details>
+<summary><strong>Rebuild the CAD and animations</strong></summary>
 
 From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). These commands replace the generated G files in place.
 
@@ -51,10 +56,13 @@ cd Ori-G
 ../.venv/bin/python check.py
 ```
 
-[Geometry generator](Ori-G/lift.py) · [Fit and load checks](Ori-G/check.py) · [Airflow estimates](Ori-G/study/air.csv)
+[Geometry generator](Ori-G/lift.py) · [Fit checks](Ori-G/check.py) · [Airflow estimates](Ori-G/study/air.csv) · [Render the GIFs](tools/README.md)
+</details>
 
-## Earlier designs
+<details>
+<summary><strong>Explore the earlier designs</strong></summary>
 
-Revision G has fixed stops at 80%. [Revision F](README-F.md) used a scissor lift. Its [tabletop animation](watch/prototype-F/table-F.mp4), [exposed mechanism animation](watch/prototype-F/linkage-F.mp4) and [height viewer](watch/Ori-height-F.html) document that earlier design. Keep F rail exports and hardware separate from G.
+The [design archive](archive/) traces the early height studies through the [five-stage scissor lift](archive/README-F.md). The [adjustable tabletop viewer](archive/watch/Ori-height-F.html) and [mechanism film](archive/watch/prototype-F/linkage-F.mp4) show F. Its rail files and hardware belong to that revision. G uses fixed stops at 80%.
 
-The root `design/`, `cad/`, `quotes/` and `variants/` directories belong to F and earlier studies. Current build files live under [Ori-G](Ori-G/). [Browse the visual archive](watch/) or [download earlier packages](https://github.com/RomanSlack/retracting_lamp/releases/tag/archive-b-f).
+[Earlier downloads](https://github.com/RomanSlack/retracting_lamp/releases/tag/archive-b-f) · [Full-resolution G render](watch/prototype-G/ori-g-table.jpg)
+</details>

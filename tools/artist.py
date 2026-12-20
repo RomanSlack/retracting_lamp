@@ -1,10 +1,12 @@
 from pathlib import Path
-src=Path('design/studio.py').read_text()
+import sys
+sys.path.insert(0,str(Path('archive/design').resolve()))
+src=Path('archive/design/studio.py').read_text()
 exec(src[:src.index("for name,(mat,verts")]+src[src.index("mesh('Ground'"):src.index("def sleeve(lift)")]+src[src.index('def aim('):src.index('def frame(')])
 from math import pi,sqrt,cos,sin
 mats['ivory']=new('Porcelain','e7dfcb',.53)
 mats['sand']=new('Maple','d1c4ae',.43)
-for name,(verts,faces) in json.load(open('build/sourceG/mesh.json')).items():
+for name,(verts,faces) in json.load(open('tools/mesh.json')).items():
     k={'cap':'cap','brass':'gold','case':'cherry','tray':'al','latch-space':'black','strike-body':'black','reed':'pcb','magnet-space':'steel'}.get(name,'ivory')
     if name.startswith('pad'):k='black'
     if name.startswith('led'):k='diode'

@@ -10,4 +10,5 @@
 *.step -text -diff
 *.dxf -text -diff
 **/parts*.json -diff
-watch/*.html -diff
+**/watch/*.html -diff
+*.gif binary

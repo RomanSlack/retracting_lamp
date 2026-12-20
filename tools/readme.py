@@ -2,8 +2,8 @@
 from pathlib import Path
 import sys
 sys.argv.extend(['--','readme'])
-exec(Path('build/sourceG/artist.py').read_text().split('s.render.resolution_x=')[0])
-exec(Path('design/room.py').read_text().split("if 'movie' in args:")[0])
+exec(Path('tools/artist.py').read_text().split('s.render.resolution_x=')[0])
+exec(Path('archive/design/room.py').read_text().split("if 'movie' in args:")[0])
 s.render.resolution_x=1920
 s.render.resolution_y=1000
 s.cycles.samples=72
@@ -13,7 +13,7 @@ cam.data.lens=59
 cam.data.dof.focus_distance=(cam.location-v((0,-38,145))).length
 cam.data.dof.aperture_fstop=.7
 for shot in ['table','closed']:
-    target=Path('docs',f'ori-g-{shot}.jpg')
+    target=Path('watch/prototype-G',f'ori-g-{shot}.jpg')
     if shot=='closed':
         b.data.objects.remove(cover,do_unlink=True)
         b.data.objects.remove(coil,do_unlink=True)

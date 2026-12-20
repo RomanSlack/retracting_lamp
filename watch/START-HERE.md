@@ -4,7 +4,7 @@ Saved December 20, 2026. Revision G is the simplified 80% prototype. Nothing has
 ## Where to look
 - [Open the shopping list](Ori-G-shopping.html) for Amazon links, alternatives, the eBay board, and the message to the seller. Select packs to estimate a subtotal. Prices and Prime offers are a snapshot. The preselected spool is an example.
 - See [the finished look](prototype-G/lamp-G.png), [the exposed lift](prototype-G/guide-G.png) and [the folded lift](prototype-G/stowed-G.png).
-- [Download the two-sleeve test](../Ori-G-first-print.zip) or read [the test instructions](../Ori-G/FIRST-PRINT.md). Guides 6 and 7 use about 17 g of PETG. Test by hand with no spring or power.
+- [Download the two-sleeve test](downloads/Ori-G-first-print.zip) or read [the test instructions](../Ori-G/FIRST-PRINT.md). Guides 6 and 7 use about 17 g of PETG. Test by hand with no spring or power.
 - [Shopping CSV](../Ori-G/shopping.csv) · [Build notes](../Ori-G/README.md) · [Engineering checks](../Ori-G/ENGINEERING.md) · [Supplier briefs](../Ori-G/quote/) · [Raised CAD](../Ori-G/raised.step) · [Closed CAD](../Ori-G/closed.step)
 
 ## Decisions saved
