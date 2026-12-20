@@ -1,0 +1,22 @@
+Stage,Used,Item,Pack USD,Vendor,Shipping or status,Fit note,Link
+Test,1 spool,Creality white PETG,12.34,Amazon,Prime shown,"1.75 mm, 1 kg. Print guides 6 and 7 first. Use your own spool if available.",https://www.amazon.com/dp/B0BZCXYF8G
+Test,1,PR-4PK push latch,1.70,Sugatsune,MSRP,Only after the dry fit. Check actual release stroke and holding force.,https://www.sugatsune.com/non-magnetic-mini-push-latch/
+Test,1,PR4PKB/STRIKE1,1.20,Sugatsune,MSRP,Wood striker for the latch. Both pieces are sold separately.,https://www.sugatsune.com/pr4pkb-strike1-for-wood-pr4pkb-strike1/
+Quote,1,Guided compression spring,,Minuteman,Feasibility,"Special winding. Ask about buckling, rubbing, cost and achievable load before committing.",https://minutemansprings.com/quote/
+Quote,1,Translucent bellows,,Nabell,Feasibility,"Need a sealed lighting sample. Confirm material, seam, resistance and price.",https://nabell.com/custom-bellows/
+Quote,1,Aluminum tray,,OSH Cut,Quote,338 × 114 × 3 mm finished. Local offcut or quote the DXF with secondary machining.,https://www.oshcut.com/
+Wood,1,12/4 black cherry,60.95,eBay,Lower 48 free,"Green Valley, item 256412589190. Approximately 24 × 6 × 3 in. Ask for actual photos. See the seller note.",https://www.ebay.com/itm/256412589190
+Wood,125 ml,Osmo 3031 clear matte,23.99,Amazon,Prime shown,US high solid finish. Test the color on a chip-carved offcut before applying it to the case.,https://www.amazon.com/dp/B079VRLGFC
+Wood,1 offcut,6 mm brass rod,7.39,Amazon,Prime shown,Cut one 1.1 mm disc for the cap. Skip the two-pack if you have a brass scrap.,https://www.amazon.com/dp/B0DRPCNFGP
+Wood,4 feet,20 × 2 mm clear bumpers,5.59,Amazon,Prime shown,24 per pack. Test adhesion and keep the vent clear.,https://www.amazon.com/dp/B0H4TS4CFJ
+Wood,4 screws,Countersunk wood screw kit,8.49,Amazon,Prime shown,Use two M3 × 12 for the tray and two M2.5 × 6 for the striker. Check head sizes and tip clearance.,https://www.amazon.com/dp/B0F4JRY6FX
+Light,2 cuts,PAUTIX 2700 K USB COB,13.59,Amazon,Prime shown,"Color choice. Check for labeled cut pads, width ≤ 8 mm and sections ≤ 64 mm. Skip if unconfirmed.",https://www.amazon.com/dp/B09JS2L7PM
+Light,1 set,Gebildet NC reed and magnet,9.99,Amazon,Prime shown,Ten pairs. Confirm continuity without the magnet and open circuit throughout the press. 0.5 A switching limit.,https://www.amazon.com/dp/B088CQL44X
+Light,1,HomeSpot USB-A supply,7.19,Amazon,Prime shown,"Reuse a regulated 5 V, 1 A supply if available. For the two short sections only.",https://www.amazon.com/dp/B017TXGM4I
+Light,1,EZFIT long thread gland,11.99,Amazon,Prime shown,"Use the PG7 from this set. Measure thread, nut and jacket before drilling.",https://www.amazon.com/dp/B08JMCVJRV
+Light,1,500 mA axial fuse,10.43,Amazon,Check shipping,"Five-pack candidate. Verify source, DC interrupt rating and inrush before use.",https://www.amazon.com/dp/B00EN2DSGE
+Light,1 set,Wiring and thermal protection,,Local,Pending,"Include thermal cutoff selected by test, insulation, clips, leads, sealant and compatible adhesives.",
+Alternates,2 cuts,Aclorol 3000 K USB COB,9.99,Amazon,Prime shown,"Instead of PAUTIX. 8 mm, 8 W/m, cut only at pads. Two 64 mm runs would use 1.02 W at 5 V.",https://www.amazon.com/dp/B0DZB9JWY1
+Alternates,1,USB-A 20 AWG pigtail,4.99,Amazon,Prime shown,Only if the selected strip lead cannot be reused. Measure the jacket for strain relief.,https://www.amazon.com/dp/B0GS8S6K9F
+Alternates,1 plate,6061 aluminum blanks,32.99,Amazon,Check shipping,"Instead of a tray quote. Pack of three, 8 × 16 in. Listing mixes 3 mm and 1/8 in. Finish one to 3 mm.",https://www.amazon.com/dp/B0F9NS68FP
+Alternates,1,Cherry lumber by size,,Woodworkers Source,By size,"Request a clear block plus matching cap stock. Confirm width, grain, minimum order and shipping.",https://www.woodworkerssource.com/shop/product/che124.html

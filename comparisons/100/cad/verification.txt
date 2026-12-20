@@ -1,0 +1,42 @@
+carving
+Lift -1.8 mm, rigid volume overlaps (mm^3) []
+Lift 0 mm, rigid volume overlaps (mm^3) []
+Lift 1 mm, rigid volume overlaps (mm^3) []
+Lift 296 mm, rigid volume overlaps (mm^3) []
+Lift 10 mm, rigid volume overlaps (mm^3) []
+Lift 20 mm, rigid volume overlaps (mm^3) []
+Lift 30 mm, rigid volume overlaps (mm^3) []
+Lift 40 mm, rigid volume overlaps (mm^3) []
+Lift 50 mm, rigid volume overlaps (mm^3) []
+Lift 60 mm, rigid volume overlaps (mm^3) []
+Lift 70 mm, rigid volume overlaps (mm^3) []
+Lift 80 mm, rigid volume overlaps (mm^3) []
+Lift 90 mm, rigid volume overlaps (mm^3) []
+Lift 100 mm, rigid volume overlaps (mm^3) []
+Lift 110 mm, rigid volume overlaps (mm^3) []
+Lift 120 mm, rigid volume overlaps (mm^3) []
+Lift 130 mm, rigid volume overlaps (mm^3) []
+Lift 140 mm, rigid volume overlaps (mm^3) []
+Lift 150 mm, rigid volume overlaps (mm^3) []
+Lift 160 mm, rigid volume overlaps (mm^3) []
+Lift 170 mm, rigid volume overlaps (mm^3) []
+Lift 180 mm, rigid volume overlaps (mm^3) []
+Lift 190 mm, rigid volume overlaps (mm^3) []
+Lift 200 mm, rigid volume overlaps (mm^3) []
+Lift 210 mm, rigid volume overlaps (mm^3) []
+Lift 220 mm, rigid volume overlaps (mm^3) []
+Lift 230 mm, rigid volume overlaps (mm^3) []
+Lift 240 mm, rigid volume overlaps (mm^3) []
+Lift 250 mm, rigid volume overlaps (mm^3) []
+Lift 260 mm, rigid volume overlaps (mm^3) []
+Lift 270 mm, rigid volume overlaps (mm^3) []
+Lift 280 mm, rigid volume overlaps (mm^3) []
+Lift 290 mm, rigid volume overlaps (mm^3) []
+Total rigid conflicts: 0
+Column minima [-1.8, 5.081427750289381, 7.2213084696446685, 0.9756329329429052, 648.2337077375718, 2.54389708648468, 196.68948004726298, 0.16482271155043737, 0.7614470864846803, 77.72002484335509, 33.70602608552284, 3.196002395667265, 10.227207666135248, 62.2]
+Column maxima [296.0, 52.903335891042715, 34.724887952581184, 29.799999817784258, 1084.5170742079988, 2.592504912136409, 338.8303150215289, 0.24690538688338107, 0.8100549121364092, 95.49557825241705, 52.3703571650379, 5.1130662894871755, 16.361812126358963, 360.0]
+Nominal time 4.404062781557308
+open 211 valid solids 211
+STEP wood length / height / tabletop height 360.0 360.0 362.0
+closed 211 valid solids 211
+STEP wood length / height / tabletop height 360.0 64.0 66.0

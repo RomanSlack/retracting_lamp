@@ -1,0 +1,13 @@
+DXF,Width mm,Height mm,entity count
+anchor.dxf,20.0,39.0,5
+bellows_ring.dxf,108.0,108.0,20
+cap_core.dxf,110.0,110.0,14
+crank.dxf,21.2,25.3262,9
+latch_plate.dxf,14.0,35.0,18
+link_drive.dxf,76.0,6.0,8
+link_plain.dxf,75.2,5.2,7
+rail_base.dxf,82.0,15.0,9
+rail_top.dxf,82.0,9.0,9
+shade_one_face_trial.dxf,92.0,397.4,54
+switch_mount.dxf,14.0,26.0,12
+tray_through_only.dxf,338.0,114.0,50

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ori · Lamp height study</title>
+<style>
+@font-face{font-family:Text;src:url(data:font/woff2;base64,__SANS__)}
+@font-face{font-family:Figure;src:url(data:font/woff2;base64,__SERIF__)}
+:root{--paper:oklch(97% .008 92);--ink:oklch(24% .016 130);--muted:oklch(43% .013 130);--rule:oklch(81% .013 95);--brass:oklch(48% .102 53);--clear:white}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.4 Text,sans-serif;background:var(--paper);font-variant-numeric:tabular-nums}
+main{width:min(1550px,96%,calc(125vh + 310px));margin:auto;padding:0 1.8vw 24px}
+header,footer,.row,dl div,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{padding:20px 0;margin-bottom:24px;border-bottom:1px solid var(--rule)}
+h1{font:30px/1 Figure,serif;margin:0;display:flex;align-items:center;gap:14px}
+h1 svg{color:var(--brass)}
+.kicker,footer{letter-spacing:.13em;text-transform:uppercase;font-size:12px;color:var(--muted)}
+.workspace{display:grid;grid-template-columns: minmax(0,1fr) clamp(284px,25vw,352px);align-items:center;gap:clamp(24px,4vw,72px)}
+figure{margin:0;position:relative;overflow:hidden;background:var(--rule)}
+img{display:block;width:100%;aspect-ratio:4/3;touch-action:pan-x;cursor:ns-resize;-webkit-user-drag:none;user-select:none}
+figcaption{position:absolute;left:16px;bottom:16px;display:flex;gap:10px;align-items:center;color:var(--clear);padding:8px 14px;border-radius:4px;background:var(--ink);font-size:12px;pointer-events:none}
+button{cursor:pointer;font:inherit;background:transparent;border:1px solid var(--rule);border-radius:4px;color:inherit;min-height:44px;padding:8px 10px;transition:background .14s,color .14s}
+button:hover{border-color:var(--ink);background:oklch(92% .012 100)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--brass);outline-offset:4px}
+button:active{opacity:.78}button[aria-pressed=true]{transition:none;color:var(--clear);background:var(--ink);border-color:var(--ink)}
+#fold{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:13px}
+label{font-size:19px}output{font:48px/1.25 Figure,serif;letter-spacing:-.04em}
+input{display:block;margin:8px 0 4px;height:40px;width:100%;accent-color:var(--brass);cursor:pointer}
+nav{gap:6px}nav button{flex:1;padding-inline:4px;font-size:14px}
+dl{margin:24px 0}dl div{border-bottom:1px solid var(--rule);padding:11px 0}
+dt{font-size:14px;color:var(--muted)}dd{margin:0}
+.save{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;background:var(--brass);color:var(--clear);border:none}
+.save:hover{background:var(--ink)}
+aside p{font-size:13px;color:var(--muted);margin:10px 0 0}
+footer{margin-top:24px;border-top:1px solid var(--rule);padding-top:16px;letter-spacing:.07em}
+@media(max-width:880px){
+main{width:100%;padding:0 0 24px}
+.workspace{display:block}header{padding:14px 18px;margin:0;border:0}h1{font-size:24px}
+aside,footer{margin:16px 5vw 0}output{font-size:38px}dl{margin:12px 0 20px}dl div{padding:8px 0}
+figcaption{left:8px;bottom:8px;padding:6px 8px;font-size:11px}footer{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+<main>
+<header><h1><svg width="29" height="31" viewBox="0 0 29 31" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2h17M8 5l13 2-13 3 13 3-13 3 13 3-13 2M1 24h27v5H1z"/></svg>Ori</h1>
+<span class="kicker">Table study</span></header>
+<div class="workspace">
+<figure><img id="scene" draggable="false" alt="Carved cherry lamp beside a tea cup and books"><figcaption>↕ &nbsp; Drag up or down</figcaption></figure>
+<aside>
+<div class="row"><label for="rise">Lamp rise</label><button id="fold">Close lamp</button></div>
+<div class="row"><output id="pct" for="rise">80%</output><span id="travel"></span></div>
+<input id="rise" type="range" min="40" max="100" step="1" value="80" aria-label="Rise as percentage of full travel">
+<nav aria-label="Rise presets"><button>40%</button><button>60%</button><button>80%</button><button>100%</button></nav>
+<dl><div><dt>Base length</dt><dd>360 mm</dd></div><div><dt>Wood to wood</dt><dd id="wood"></dd></div><div><dt>Table to top</dt><dd id="topHeight"></dd></div></dl>
+<button class="save" id="save"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg><span id="exportLabel">Save rail DXF</span></button>
+<p id="advice" aria-live="polite"></p>
+</aside></div>
+<footer><span>Fixed base · 360 × 124 mm</span><span>Rev F &nbsp; / &nbsp; Prototype</span></footer>
+</main>
+<script>
+const frames=__FRAMES__;
+const dxf=__DXF__;
+const el=id=>document.getElementById(id);
+const slider=el('rise'),scene=el('scene'),fold=el('fold'),buttons=[...document.querySelectorAll('nav button')];
+let closed=false;
+const round=v=>Number(v.toFixed(2))+' mm';
+function show(p,shut=false){
+  closed=shut;slider.value=p;p=Number(slider.value);
+  const lift=p*2.96,current=closed?0:lift;
+  el('pct').value=p+'%';el('travel').textContent=round(lift)+' lift';
+  el('wood').textContent=round(current+64);el('topHeight').textContent=round(current+66);
+  fold.textContent=closed?'Open lamp':'Close lamp';
+  buttons.forEach(b=>b.setAttribute('aria-pressed',!closed&&parseInt(b.textContent)===p));
+  scene.src=frames[closed?0:p];scene.alt='Ori lamp '+(closed?'folded':'raised '+round(lift))+' beside a 78 mm tea cup';
+  el('advice').textContent=p>85?'Above 85%, use the alternate tray and catch support. Generate the matching STEP set before cutting.':'Four rail profiles for this rise. Machine the mounting holes separately using the build guide.';
+  el('exportLabel').textContent='Save '+p+'% rail DXF';
+  slider.setAttribute('aria-valuetext',p+' percent, '+round(lift)+' lift');
+}
+buttons.forEach(b=>b.onclick=()=>show(parseInt(b.textContent)));
+fold.onclick=()=>show(slider.value,!closed);
+slider.oninput=()=>show(slider.value);
+let start;
+scene.onpointerdown=e=>{e.preventDefault();scene.setPointerCapture(e.pointerId);start=[e.clientY,closed?40:Number(slider.value)]};
+scene.onpointermove=e=>{if(start&&scene.hasPointerCapture(e.pointerId))show(Math.round(start[1]+(start[0]-e.clientY)*210/scene.clientHeight))};
+scene.onlostpointercapture=()=>start=null;
+el('save').onclick=()=>{
+ const p=Number(slider.value);
+ const left=5+Math.sqrt(4900-((39+p*2.96)/5)**2)+.125;
+ const blob=new Blob([dxf.replaceAll('LEFT_SLOT_CENTER',left.toFixed(7))],{type:'application/dxf'});
+ const a=document.createElement('a'); a.href=URL.createObjectURL(blob);a.download='Ori-'+p+'pct-4-rails-mm.dxf';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+show(80);
+</script>
+</html>

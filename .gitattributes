@@ -1,0 +1,13 @@
+*.blend binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.stl binary
+*.woff2 binary
+*.xlsx binary
+*.pdf binary
+*.zip binary
+*.step -text -diff
+*.dxf -text -diff
+**/parts*.json -diff
+watch/*.html -diff

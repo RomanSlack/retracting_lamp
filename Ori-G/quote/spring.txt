@@ -1,0 +1,10 @@
+ORI G • feasibility and price request • 1 / 3 / 10 samples
+Please assess whether a guided, low-rate compression spring is practical. The lamp moves vertically. Please propose a viable winding or decline if unsuitable. Dimensions in mm. Desired loads at working lengths, ±5% target.
+
+50.2   4.83 N   deepest press
+52.0   4.81 N   latched
+288.8  2.45 N   fully open
+
+Provisional mean diameter 73. Seat ID 75.4 and inside opening diameter 69.2. Two flats on seat at y ±37.5. Center mast maximum circumscribed diameter 67.9 at base, tapering in steps. External flexible shade clear width about 94. It provides no support. Require a captured spring, closed ends, loaded OD and ID envelope over full travel, containment details, buckling assessment, drag, set and fatigue data. Do not assume the mast alone suffices. Reject exposed sharp ends. Discuss modifications before quoting tooling.
+
+The initial estimate assumes 1.63 wire, 18 active and two inactive turns, free length 535, shear modulus 79 GPa. Spring index 44.8 and slenderness 7.33 are outside typical guidance. No material, stress limit or service life approved. The uniform helix shown in CAD is a space reference only. Do not manufacture to that helix.

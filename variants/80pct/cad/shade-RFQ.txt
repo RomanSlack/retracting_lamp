@@ -1,0 +1,17 @@
+ORI F  /  Flexible shade sample brief
+Square outward-folding translucent lighting bellows, attached at Z48 to
+the fixed ring and to the cap underside. Clear aperture >=92 × 92. Overall
+outside <=108 × 108 throughout stroke including the corner gussets. Allow
+the tabs to face outward. Compressed stack <=10.2 mm INCLUDING adhesive
+and hems. Latched 12 mm. Normal working span 248.8 mm at 80%, 308 at 100%.
+26 pleats on the concept surface. Ask for thin flexible gussets, controlled
+compression, fire/temperature data and samples. Measure peak axial resistance
+throughout travel. Initial shade target <=0.15 N on extension, leaving 0.21 N
+of the assumed drag for the rest of the build. Measure before tooling.
+A square shell with perfect mitred corners cannot be folded from one rigid
+sheet as drawn. The four faces change apparent edge length. The flat DXF
+is one 92 mm-wide paper strip for an unpowered face test. Cut only the CUT
+layer. Crease 53 alternating lines starting and ending 5 mm from the ends.
+Keep folds outside the root plane. Do not join flat edges with rigid tape.
+A real sheath needs a supplier's gusset pattern. It cannot act as a pinch
+guard. Validate light transmission, seam bulk, heat, cycling and shadows.

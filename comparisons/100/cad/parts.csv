@@ -1,0 +1,212 @@
+STEP name,finish code,X extent mm (unposed),Y mm,Z mm,volume mm3,status
+case_ash,ash,360.007,124.007,64.007,798648.294,nominal
+case_tray,steel,338.005,116.005,3.016,116621.724,nominal
+case_foot_-145_-48,black,14.003,14.005,2.006,307.876,nominal
+case_foot_-145_48,black,14.003,14.005,2.006,307.876,nominal
+case_foot_145_-48,black,14.003,14.005,2.006,307.876,nominal
+case_foot_145_48,black,14.003,14.005,2.006,307.876,nominal
+case_gland,black,6.002,10.003,6.001,169.332,interface envelope
+case_lead,black,3.701,39.002,3.701,419.332,interface envelope
+head_core,cap,110.005,110.005,4.011,48111.785,nominal
+head_cap,cap,110.005,110.005,2.004,24012.34,nominal
+head_dot,gold,6.001,6.002,1.103,31.102,nominal
+arm_0_0_-1,bronze,75.2,2.002,5.202,712.408,nominal
+arm_0_1_-1,steel,75.2,2.002,5.202,726.924,nominal
+cross_0_-1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_0_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+arm_1_0_-1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_1_1_-1,steel,75.2,2.002,5.202,726.924,nominal
+cross_1_-1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_1_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_1_0_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_1_1_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_1_0_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_1_1_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_2_0_-1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_2_1_-1,steel,75.2,2.002,5.202,726.924,nominal
+cross_2_-1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_2_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_2_0_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_2_1_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_2_0_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_2_1_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_3_0_-1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_3_1_-1,steel,75.2,2.002,5.202,726.924,nominal
+cross_3_-1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_3_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_3_0_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_3_1_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_3_0_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_3_1_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_4_0_-1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_4_1_-1,steel,75.2,2.002,5.202,726.924,nominal
+cross_4_-1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_4_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_4_0_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_4_1_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_4_0_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_4_1_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_5_0_-1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_5_1_-1,steel,75.2,2.002,5.202,726.924,nominal
+cross_5_-1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_5_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_5_0_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_5_1_-1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_5_0_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_5_1_-1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+base_rail_-1,al,80.0,4.001,15.0,4349.756,nominal
+head_rail_-1,al,80.0,4.001,9.0,2446.846,nominal
+crank_plate_-1,bronze,21.202,2.003,27.141,723.433,nominal
+base_anchor_-1,al,20.0,6.001,39.001,4527.883,nominal
+base_spacer_-48_-1,al,6.001,6.002,41.003,957.989,nominal
+base_spacer_48_-1,al,6.001,6.002,41.003,957.989,nominal
+base_stop_-1,black,6.001,6.002,53.203,1450.198,nominal
+base_backstop_-1,black,6.001,6.002,53.203,1450.198,nominal
+base_pillar_-1,al,6.001,6.002,45.603,1065.471,nominal
+base_led_-1,board,75.0,8.0,1.4,839.7,interface envelope
+base_emitter_-1,diode,73.0,3.0,0.6,131.271,interface envelope
+arm_0_0_1,bronze,75.2,2.002,5.202,712.408,nominal
+arm_0_1_1,steel,75.2,2.002,5.202,726.924,nominal
+cross_0_1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_0_1_shim,black,4.702,0.202,4.701,1.96,nominal
+arm_1_0_1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_1_1_1,steel,75.2,2.002,5.202,726.924,nominal
+cross_1_1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_1_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_1_0_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_1_1_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_1_0_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_1_1_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_2_0_1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_2_1_1,steel,75.2,2.002,5.202,726.924,nominal
+cross_2_1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_2_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_2_0_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_2_1_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_2_0_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_2_1_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_3_0_1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_3_1_1,steel,75.2,2.002,5.202,726.924,nominal
+cross_3_1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_3_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_3_0_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_3_1_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_3_0_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_3_1_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_4_0_1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_4_1_1,steel,75.2,2.002,5.202,726.924,nominal
+cross_4_1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_4_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_4_0_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_4_1_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_4_0_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_4_1_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+arm_5_0_1,bronze,75.2,2.002,5.202,726.924,nominal
+arm_5_1_1,steel,75.2,2.002,5.202,726.924,nominal
+cross_5_1,al,4.702,5.962,4.701,58.578,assembled pin and collars
+cross_5_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_5_0_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_5_1_1_shim,black,4.702,0.202,4.701,1.96,nominal
+pin_5_0_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+pin_5_1_1,gold,4.702,5.962,4.701,58.578,assembled pin and collars
+base_rail_1,al,80.0,4.001,15.0,4349.756,nominal
+head_rail_1,al,80.0,4.001,9.0,2446.846,nominal
+crank_plate_1,bronze,21.202,2.003,27.141,723.433,nominal
+base_anchor_1,al,20.0,6.001,39.001,4527.883,nominal
+base_spacer_-48_1,al,6.001,6.002,41.003,957.989,nominal
+base_spacer_48_1,al,6.001,6.002,41.003,957.989,nominal
+base_stop_1,black,6.001,6.002,53.203,1450.198,nominal
+base_backstop_1,black,6.001,6.002,53.203,1450.198,nominal
+base_pillar_1,al,6.001,6.002,45.603,1065.471,nominal
+base_led_1,board,75.0,8.0,1.4,839.7,interface envelope
+base_emitter_1,diode,73.0,3.0,0.6,131.271,interface envelope
+base_ring,al,108.003,108.003,2.013,7003.228,nominal
+pin_0_0_axle,steel,4.702,63.802,4.701,467.425,assembled pin and collars
+pin_0_0_bush_-1,al,4.602,3.802,4.601,34.471,nominal
+pin_0_0_bush_1,al,4.602,3.802,4.601,34.471,nominal
+pin_0_0_inner,al,5.002,35.002,5.001,423.055,nominal
+pin_0_1_axle,steel,4.702,63.802,4.701,467.425,assembled pin and collars
+pin_0_1_bush_-1,al,4.602,1.602,4.601,14.514,nominal
+pin_0_1_bush_1,al,4.602,1.602,4.601,14.514,nominal
+pin_0_1_inner,al,5.002,46.202,5.001,558.432,nominal
+pin_6_0_axle,steel,4.702,63.802,4.701,467.425,assembled pin and collars
+pin_6_0_bush_-1,al,4.602,1.602,4.601,14.514,nominal
+pin_6_0_bush_1,al,4.602,1.602,4.601,14.514,nominal
+pin_6_0_inner,al,5.002,46.202,5.001,558.432,nominal
+pin_6_1_axle,steel,4.702,63.802,4.701,467.425,assembled pin and collars
+pin_6_1_bush_-1,al,4.602,3.802,4.601,34.471,nominal
+pin_6_1_bush_1,al,4.602,3.802,4.601,34.471,nominal
+pin_6_1_inner,al,5.002,41.802,5.001,505.248,nominal
+crank_shim_-1_0,al,4.702,1.202,4.701,11.762,nominal
+crank_shim_-1_14,al,4.702,1.202,4.701,11.762,nominal
+crank_shim_1_0,al,4.702,1.202,4.701,11.762,nominal
+crank_shim_1_14,al,4.702,1.202,4.701,11.762,nominal
+crank_spacer,al,4.902,35.002,4.901,395.841,nominal
+crank_drivepin,steel,3.001,45.901,3.001,324.448,nominal
+crank_pullpin,steel,3.001,39.101,3.001,276.382,nominal
+base_anchor_pin,steel,3.001,57.201,3.001,367.86,nominal
+base_locknut_-1,steel,4.802,3.102,4.801,46.357,simplified fastener
+base_locknut_1,steel,4.802,3.102,4.801,46.357,simplified fastener
+fixedeye_spring_eye,black,8.003,6.004,8.002,256.307,interface envelope
+fixedeye_oil_eye,black,8.003,6.004,8.002,256.307,interface envelope
+fixedeye_sleeve_0,al,4.802,5.352,4.801,56.431,nominal
+fixedeye_sleeve_1,al,4.802,11.802,4.801,124.465,nominal
+fixedeye_sleeve_2,al,4.802,5.352,4.801,56.431,nominal
+moving_spring_eye,black,8.003,6.004,8.002,256.307,interface envelope
+moving_oil_eye,black,8.003,6.004,8.002,256.307,interface envelope
+moving_sleeve_0,al,4.802,5.352,4.801,56.431,nominal
+moving_sleeve_1,al,4.802,11.802,4.801,124.465,nominal
+moving_sleeve_2,al,4.802,5.352,4.801,56.431,nominal
+fixedeye_oil_space,steel,61.005,15.005,15.003,9551.164,interface envelope
+moving_oil_rod,al,34.002,3.501,3.501,327.118,interface envelope
+fixedeye_spring_space,gold,77.413,14.005,14.003,11915.789,interface envelope
+fixedeye_spring_neck,steel,5.001,2.801,2.801,30.788,interface envelope
+moving_spring_neck,steel,5.001,2.801,2.801,30.788,interface envelope
+base_anchor_shim_-1,al,4.802,0.502,4.801,5.274,nominal
+base_anchor_shim_1,al,4.802,0.502,4.801,5.274,nominal
+base_latch_plate,al,14.001,35.001,2.001,834.542,nominal
+base_latch_space,black,7.0,10.9,15.0,880.445,interface envelope
+head_strike_space,black,7.001,21.001,2.001,271.046,interface envelope
+base_switch_mount,al,14.0,6.001,24.0,1840.657,nominal
+base_switch_space,black,6.5,5.801,12.7,434.695,interface envelope
+base_trayfix_0,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_1,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_2,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_3,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_4,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_5,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_6,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_7,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_8,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_9,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_10,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_11,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_12,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_13,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_14,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_15,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_16,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_17,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_18,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_19,steel,5.982,5.983,10.012,65.334,simplified fastener
+base_trayfix_20,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_trayfix_21,steel,3.995,3.995,8.008,20.95,simplified fastener
+head_capfix_-1_-22,steel,3.995,3.995,8.008,20.95,simplified fastener
+head_capfix_-1_-5,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_ringfix_-1_-48,steel,5.982,5.983,8.012,55.673,simplified fastener
+base_ringfix_-1_48,steel,5.982,5.983,8.012,55.673,simplified fastener
+base_latchfix_-1,steel,5.501,5.502,9.652,77.845,simplified fastener
+head_strikefix_-1,steel,1.66,1.661,5.501,11.903,simplified fastener
+case_woodfix_-1_-34,steel,6.023,6.024,12.013,60.559,simplified fastener
+case_woodfix_-1_34,steel,6.023,6.024,12.013,60.559,simplified fastener
+head_capfix_1_-22,steel,3.995,3.995,8.008,20.95,simplified fastener
+head_capfix_1_-5,steel,3.995,3.995,8.008,20.95,simplified fastener
+base_ringfix_1_-48,steel,5.982,5.983,8.012,55.673,simplified fastener
+base_ringfix_1_48,steel,5.982,5.983,8.012,55.673,simplified fastener
+base_latchfix_1,steel,5.501,5.502,9.652,77.845,simplified fastener
+head_strikefix_1,steel,1.66,1.661,5.501,11.903,simplified fastener
+case_woodfix_1_-34,steel,6.023,6.024,12.013,60.559,simplified fastener
+case_woodfix_1_34,steel,6.023,6.024,12.013,60.559,simplified fastener
+base_switchfix_18,steel,4.602,17.601,4.601,105.474,simplified fastener
+base_switchfix_24.5,steel,4.602,17.601,4.601,105.474,simplified fastener
+shade_envelope,paper,,,,,flexible envelope

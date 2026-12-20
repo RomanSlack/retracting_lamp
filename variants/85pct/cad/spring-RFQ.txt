@@ -1,0 +1,18 @@
+ORI F  /  Purchase specification for quoting and bench sampling only
+One axial extension spring. Loads applied through two parallel 3.00 mm pins.
+Give force versus PIN CENTRE distance, including end compliance. Forces below
+are targets on the return (contracting) stroke. Acceptable design targets ±5%.
+  76.48 mm    32.41 N   full 100% rise
+  81.98 mm    38.18 N   80% rise
+  97.40 mm    54.37 N   latched
+  97.50 mm    54.48 N   maximum press
+Approximate rate 1.05 N/mm across this range. No load or solid-length rating
+is implied. Size wire, ends, initial tension and free length to these data.
+Body including fittings within Ø14 swept envelope. Two captive parallel eyes
+(axes Y), Ø3.1 running holes. OD8 × 6 wide at pin is allocated. Use closed
+eyes or equivalent positive retainers. Return actual eye geometry and body
+length before machining the eye spacers. End axes swing about 6 degrees.
+Supply drawing, tolerances, maximum working extension and load, relaxation,
+end stress, endurance data and recommended containment. Do not wind by hand.
+Do not energize a spring trial until the anchor, guard and pin joints have
+been proof-tested separately in a fixture.

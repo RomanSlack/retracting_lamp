@@ -1,0 +1,25 @@
+# G • fit review
+
+## The slide
+
+Guide 0 stays on the tray. Guide 7 attaches to the cap. Insert each narrow end from below its parent before securing the outer base, inner cap and spring seats. Center the hollow latch tower first. Keep all adhesive and fasteners out of the sliding areas. In the ideal model gravity rests the middle sleeves on the tray. The cap takes up 3.5 mm of initial offset, then the innermost sleeve successively raises larger ones. The seven interfaces travel 34.329 mm each, leaving 15.671 mm of overlap at each full stop. The 45° contacts are intended to center under extension load. Check retention, twist and lateral drift. Printing error or a side load can make these ramps stick or push past one another.
+
+The nominal running gap is 0.50 mm per face, leaving 0.20 with two opposing 0.15 mm errors. At 45° that error can also accumulate into ±2.1 mm of extended height. The center post has 0.50 mm minimum free side clearance. The master CAD is a separately printed FDM trial. [JLC's guidance](https://jlc3dp.com/help/article/3d-printing-design-guideline) recommends more clearance for moving nylon parts and thicker nylon walls. Do not send all the STLs as a production nylon order. The centered rigid sweep uses 56 sampled positions with the plain shell including the deepest press and the six pickup transitions. It found no intersection over 0.0001 mm³. It does not test skew, thermal change, between-sample positions, spring bow, folds or manufacturing variation.
+
+## The lift
+
+[Compression spring design guidance](https://www.maruho-htj.co.jp/en/mnet/design/compression/) recommends an index of 6 to 15 for cold winding and a slenderness ratio up to 4. This provisional spring is 44.8 and 7.33 respectively. It may be difficult to wind and prone to bowing. Straight centered coil clearance from the largest guide is only 1.74 mm radial. End pocket clearance is 0.385 mm. Verify loaded diameter, end capture, rubbing, temperature creep and stored energy in a guarded fixture. The reference helix lacks the closed end turns. Do not preload a printed assembly on the strength of these files.
+
+The trial estimate is 4.81 N latched and 2.45 N at full extension. The [latch catalog](https://site.homedecorhardware.com/ssl/Sugatsune-2024/ss-pr-4pk.pdf) lists about 11.8 N holding force. This does not qualify retention under impact. The latch tower has an 8 × 7 seat with a 2 mm deck. Confirm the actual clip, screw lengths and 1.8 mm release movement. Test the cap at its center and corners.
+
+The model assumes a 28 g shade and half the spring and shade mass moving with the cap. Including the raised sleeves gives about 193 g final equivalent mass. With 0.25 N drag, the remaining upward force falls to 0.31 N. At 95% spring force and 0.40 N drag, only 0.033 N remains. At 0.65 N it stalls. For a 0.20 N end reserve at 95% spring, target total measured drag under 0.23 N. Measure it across travel. Stop if the spring or moving assembly deviates from the model.
+
+The port-only model assumes 0.01 m² pressure area and discharge coefficient 0.62. The 9.5 mm port predicts 3.46 s with no leaks. Another 20 mm² of leakage reduces this to 2.70 s. The 2 mm tabletop gap may further restrict flow. Trapped pressure, sleeve pickup impacts, compression effort and seam fatigue need tests. A puncture could allow an abrupt release of about 0.86 J. Independent travel restraint, spring capture and pinch protection must be designed and verified before loaded use. The flexible shade cannot serve as the restraint.
+
+## Light and enclosure
+
+Check a real 5 V sample, two equal cuts ≤64 × 8 mm. PAUTIX is the color target. Its listing did not verify cuts or width. Aclorol lists cuttable 8 mm tape at 3000 K and 8 W/m. Two 64 mm cuts imply 205 mA total. Use only labeled cut points and verify current and output on the bench. Measure lux, color and spring shadows with a sample shade. Renders approximate the glow and conceal the internal parts. They do not establish useful brightness.
+
+The proposed reed at x36.7 y−34 is 14.2 × 3.3 mm. Magnet in CAD is a reserved Ø6 × 2 volume. Confirm supplied size and orientation. Check that the reed conducts away from the magnet, opens before closure and stays open to maximum press. Test through the spring, including the final metal, shock and switching inrush. Keep loads within the supplier rating. Use an externally certified, current-limited supply, verified DC overcurrent and independent thermal protection. Qualify fault temperatures with the lamp shut and the reed stuck on. No final harness or protection thresholds are specified yet.
+
+The tentative Ø12.8 rear entry is centered 16 mm above the wood bottom. Measure the long-thread PG7 on the actual 5.6 mm wall before drilling. Confirm full nut engagement, pull resistance and matching strain relief. Insulate the tray pocket, keep conductors below the bellows seal, and verify no abrasion. Check aluminum stiffness, two-screw attachment, stability on the 2 mm feet, vent flow and any need for further retention before service.

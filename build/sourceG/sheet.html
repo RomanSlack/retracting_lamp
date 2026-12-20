@@ -1,0 +1,62 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Ori 360 · Workshop purchases</title><style>
+@font-face{font-family:Text;src:url(data:font/woff2;base64,SANSFONT)}
+@font-face{font-family:Book;src:url(data:font/woff2;base64,SERIFFONT)}
+:root{--paper:#f9f7f0;--ink:#252a22;--muted:#55594e;--rule:#d1cfc1;--clay:#924920}
+*{box-sizing:border-box}body{margin:auto;background:var(--paper);color:var(--ink);font:15px/1.5 Text,sans-serif;padding:0 clamp(16px,4vw,64px) 56px;max-width:1450px}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--rule);padding:20px 0}header strong{font:24px Book,serif}
+small,summary,.sub{font-size:12px;letter-spacing:.05em;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(420px,1.1fr);align-items:start;gap:5%;padding-top:32px}
+aside{position:sticky;top:24px}img{width:100%;display:block;aspect-ratio:1}nav{margin:12px 0;gap:4px}
+button{cursor:pointer;font:inherit;background:transparent;border:1px solid var(--rule);height:44px;border-radius:4px;color:inherit}
+nav button{flex:1}button:hover{background:#ebe6db}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+h1,h2{font:38px/1.15 Book,serif;margin:0}h2{font-size:24px;margin:36px 0 12px}
+p{margin:8px 0 16px;color:var(--muted)}.bar{background:var(--paper);border-block:1px solid var(--ink);position:sticky;top:0;padding:8px 0;z-index:1}
+output{font:24px Book,serif;font-variant-numeric:tabular-nums}
+.bar button{border:none;text-decoration:underline;text-underline-offset:4px;padding:0 8px}
+section{scroll-margin-top:80px}.row{display:grid;grid-template-columns:auto 1fr auto;border-top:1px solid var(--rule);padding:12px 0;gap:10px;align-items:start}
+.row a{display:inline-block;color:var(--clay);text-underline-offset:4px;text-decoration-thickness:1px}
+.row a:hover{color:var(--ink)}.row small{display:block;margin-top:4px;letter-spacing:0}
+.row p{font-size:14px;margin:6px 0 2px}.price{font-variant-numeric:tabular-nums;white-space:nowrap}
+label{display:flex;cursor:pointer;padding:10px;margin:-8px}input{width:20px;height:20px;accent-color:var(--ink);margin:0}
+details{background:#eee8db;padding:10px 16px;margin-bottom:16px}summary{cursor:pointer;color:var(--clay);font-size:14px;letter-spacing:0;padding:4px 0}details p{margin-bottom:4px;font-size:14px}
+#woodlink{color:var(--clay);text-underline-offset:4px}.sub{display:block;margin:12px 0;letter-spacing:0}
+@media(max-width:850px){main{display:block;padding-top:16px}aside{position:static;max-width:500px;margin:auto auto 24px}article{max-width:640px;margin:auto}header{padding:12px 0}h1{font-size:30px}h2{margin-top:24px}nav{font-size:14px}.bar{gap:4px}.bar span{font-size:13px}.bar button{font-size:14px}.row{gap:6px}}
+@media(min-width:851px){aside{max-width:calc(100vh - 160px)}}
+</style>
+<header><strong>Ori 360</strong><small>WORKSHOP &nbsp; / &nbsp; G &nbsp; · &nbsp; 80%</small></header>
+<main><aside><img id="view" src="prototype-G/lamp-G.png" alt="Carved cherry lamp at 80 percent rise">
+<nav aria-label="CAD views"><button aria-pressed="true" data-shot="lamp">Lamp</button><button aria-pressed="false" data-shot="guide">Inside</button><button aria-pressed="false" data-shot="stowed">Folded lift</button></nav>
+<p class=sub>360 × 124 mm footprint &nbsp; · &nbsp; 66 mm closed &nbsp; · &nbsp; 302.8 mm open<br>Design render. Light distribution and spring motion need bench tests.</p>
+</aside><article><h1>Workshop list</h1><p>Start with two printed sleeves. Check each pack you want to price, or jump to <a id=woodlink href="#Wood">the cherry blank</a>.</p>
+<div class=bar><span>Selected packs</span><output aria-live=polite>$12.34</output><button id=reset>Clear</button></div>
+<small class=sub>USD · Dec 20, 2026. Pack prices exclude quotes, labor, shipping and tax. Prime offers depend on your account and address.</small>
+<div id=list></div>
+</article></main><script>
+const data=ITEMS,area=document.querySelector('#list')
+const groups={Test:'01 / Test the fit',Quote:'02 / Request quotes',Wood:'03 / Carve the case',Light:'04 / Test the light',Alternates:'Alternatives'}
+const hints={Test:'Use guide-6 and guide-7 from the print folder. Check the slide by hand without a spring or power.',Quote:'Confirm all three costs before machining the cherry. The spring and shade need specialist review.',Wood:'The seller uses a representative photo and lists approximate dimensions. No returns.',Light:'Check current, cut spacing, heat and reed operation on the bench. Hold final wiring until the thermal cutoff and fuse are verified.',Alternates:'Substitute for the matching item above. Uncheck that pack to avoid double counting.'}
+for(const [g,title] of Object.entries(groups)){
+const section=document.createElement('section');section.id=g
+section.innerHTML='<h2>'+title+'</h2><p>'+hints[g]+'</p>'
+if(g==='Wood')section.innerHTML+='<details open><summary>Message for Green Valley</summary><p>Could you send photos of the actual face and end grain? I need straight, preferably quartersawn black cherry heartwood with no checks, knots or pale sapwood where I’ll carve. Will the board yield a clear 420 × 145 × 70 mm block after flattening, plus a matching 125 × 125 × 10 mm cap blank from the end?</p></details>'
+for(const [group,qty,item,price,shop,status,note,url] of data){
+if(g!==group)continue
+const row=document.createElement('div');row.className='row'
+const checkbox=price?'<label><input type=checkbox aria-label="Include '+item+'" value="'+price+'" '+(item.includes('PETG')?'checked':'')+'></label>':'<span></span>'
+const name=url?'<a href="'+url+'" target=_blank rel=noopener>'+item+' ↗</a>':item
+row.innerHTML=checkbox+'<div>'+name+'<small>'+shop+' · '+status+' · '+qty+'</small><p>'+note+'</p></div><span class=price>'+(price?'$'+price:'TBD')+'</span>'
+section.append(row)}
+area.append(section)}
+const update=()=>document.querySelector('output').textContent='$'+[...area.querySelectorAll(':checked')].reduce((a,b)=>a+Number(b.value),0).toFixed(2)
+area.onchange=update
+document.querySelector('#reset').onclick=()=>{area.querySelectorAll('input').forEach(el=>el.checked=false);update()}
+const labels={lamp:'Carved cherry lamp at 80 percent rise',guide:'Eight nested sleeves inside the spring',stowed:'Compressed lift with the shade and case removed'}
+document.querySelectorAll('nav button').forEach(btn=>btn.onclick=()=>{
+const shot=btn.dataset.shot,img=document.querySelector('#view')
+img.src='prototype-G/'+shot+'-G.png';img.alt=labels[shot]
+document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b===btn))})
+update()
+</script></html>

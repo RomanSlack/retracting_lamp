@@ -1,0 +1,4 @@
+ORI G • aluminum 6061 • request first article • mm
+Finished 338 × 114 × 3.00 ±0.05. Four R6 corners. Part origin at center in plan. STEP bottom at z2. Two Ø3.5 through at x ±161, y0. Countersink both from underside to Ø6.8 at 90° after checking screw heads. One air port Ø9.5 at x -37, y35. Cut upper face pocket 21 × 9 R2 centered x -49 y -30 to 1.8 depth. Deburr especially at wire passage. Insulate and seal after wiring. Check flatness and two-point mounting with actual case before committing.
+
+DXF gives through cuts only. Quote secondary operations separately. For home work, a local flat offcut drilled and milled from the STEP can avoid shipping a pack of three. Do not round 1/8 inch to 3.00 mm.

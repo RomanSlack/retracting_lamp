@@ -1,0 +1,11 @@
+cad/Sample-assembled.step 5 valid solids
+cad/Sample-exploded.step 5 valid solids
+Six test angles plus both sample files passed
+BOM source rows, links and quantities 73 matched
+40 STEP wood length / height / tabletop height 360.0 182.4 184.4
+80 STEP wood length / height / tabletop height 360.0 300.8 302.8
+85 STEP wood length / height / tabletop height 360.00000009999997 315.6 317.6
+86 STEP wood length / height / tabletop height 360.00000009999997 318.56 320.56
+100 STEP wood length / height / tabletop height 360.0 360.0 362.0
+All 61 frame and readout tests passed
+244 slot geometries verified. Both generated CAD rail profiles matched exports at all five built settings.

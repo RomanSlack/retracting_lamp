@@ -1,0 +1,232 @@
+STEP name,finish code,X extent mm (unposed),Y mm,Z mm,volume mm3,status
+case_ash,ash,360.0,124.0,64.0,798648.294,nominal
+case_tray,steel,338.0,116.0,3.0,116537.699,nominal
+case_foot_-145_-48,black,14.0,14.0,2.0,307.876,nominal
+case_foot_-145_48,black,14.0,14.0,2.0,307.876,nominal
+case_foot_145_-48,black,14.0,14.0,2.0,307.876,nominal
+case_foot_145_48,black,14.0,14.0,2.0,307.876,nominal
+case_gland,black,6.0,10.0,6.0,169.332,interface envelope
+case_lead,black,3.7,39.0,3.7,419.332,interface envelope
+base_cord_lower,al,22.0,12.0,10.0,2395.844,nominal
+base_cord_upper,al,22.0,12.0,9.0,2215.404,nominal
+head_core,cap,110.0,110.0,4.0,48111.785,nominal
+head_cap,cap,110.0,110.0,2.0,24012.34,nominal
+head_dot,gold,6.0,6.0,1.1,31.102,nominal
+arm_0_0_-1,bronze,76.0,2.0,6.0,833.205,nominal
+arm_0_1_-1,steel,75.2,2.0,5.2,726.924,nominal
+cross_0_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_0_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_0_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+arm_1_0_-1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_1_1_-1,steel,75.2,2.0,5.2,726.924,nominal
+cross_1_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_1_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_1_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_1_0_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_1_1_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_1_0_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_1_0_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_1_1_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_1_1_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+arm_2_0_-1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_2_1_-1,steel,75.2,2.0,5.2,726.924,nominal
+cross_2_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_2_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_2_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_2_0_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_2_1_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_2_0_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_2_0_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_2_1_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_2_1_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+arm_3_0_-1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_3_1_-1,steel,75.2,2.0,5.2,726.924,nominal
+cross_3_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_3_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_3_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_3_0_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_3_1_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_3_0_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_3_0_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_3_1_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_3_1_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+arm_4_0_-1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_4_1_-1,steel,75.2,2.0,5.2,726.924,nominal
+cross_4_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_4_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_4_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_4_0_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_4_1_-1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_4_0_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_4_0_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_4_1_-1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_4_1_-1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+base_rail_-1,al,82.0,4.0,15.0,4470.229,nominal
+head_rail_-1,al,82.0,4.0,9.0,2519.319,nominal
+crank_plate_-1,bronze,21.2,2.0,25.326,666.75,nominal
+base_anchor_-1,al,20.0,6.0,39.0,4527.883,nominal
+base_spacer_-48_-1,al,6.0,6.0,41.0,957.989,nominal
+base_spacer_48_-1,al,6.0,6.0,41.0,957.989,nominal
+base_stop_-1,black,6.0,6.0,53.2,1450.198,nominal
+base_backstop_-1,black,6.0,6.0,53.2,1450.198,nominal
+base_pillar_-1,al,6.0,6.0,45.6,1065.471,nominal
+base_led_-1,board,75.0,8.0,1.4,839.7,interface envelope
+base_emitter_-1,diode,73.0,3.0,0.6,131.271,interface envelope
+arm_0_0_1,bronze,76.0,2.0,6.0,833.205,nominal
+arm_0_1_1,steel,75.2,2.0,5.2,726.924,nominal
+cross_0_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_0_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_0_1_shim,black,4.7,0.2,4.7,1.96,nominal
+arm_1_0_1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_1_1_1,steel,75.2,2.0,5.2,726.924,nominal
+cross_1_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_1_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_1_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_1_0_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_1_1_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_1_0_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_1_0_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_1_1_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_1_1_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+arm_2_0_1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_2_1_1,steel,75.2,2.0,5.2,726.924,nominal
+cross_2_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_2_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_2_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_2_0_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_2_1_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_2_0_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_2_0_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_2_1_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_2_1_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+arm_3_0_1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_3_1_1,steel,75.2,2.0,5.2,726.924,nominal
+cross_3_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_3_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_3_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_3_0_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_3_1_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_3_0_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_3_0_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_3_1_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_3_1_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+arm_4_0_1,bronze,75.2,2.0,5.2,726.924,nominal
+arm_4_1_1,steel,75.2,2.0,5.2,726.924,nominal
+cross_4_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+cross_4_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+cross_4_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_4_0_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_4_1_1_shim,black,4.7,0.2,4.7,1.96,nominal
+pin_4_0_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_4_0_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_4_1_1,steel,4.7,5.16,4.7,39.664,M1.6 tapped barrel
+pin_4_1_1_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+base_rail_1,al,82.0,4.0,15.0,4470.229,nominal
+head_rail_1,al,82.0,4.0,9.0,2519.319,nominal
+crank_plate_1,bronze,21.2,2.0,25.326,666.75,nominal
+base_anchor_1,al,20.0,6.0,39.0,4527.883,nominal
+base_spacer_-48_1,al,6.0,6.0,41.0,957.989,nominal
+base_spacer_48_1,al,6.0,6.0,41.0,957.989,nominal
+base_stop_1,black,6.0,6.0,53.2,1450.198,nominal
+base_backstop_1,black,6.0,6.0,53.2,1450.198,nominal
+base_pillar_1,al,6.0,6.0,45.6,1065.471,nominal
+base_led_1,board,75.0,8.0,1.4,839.7,interface envelope
+base_emitter_1,diode,73.0,3.0,0.6,131.271,interface envelope
+base_ring,al,108.0,108.0,2.0,7003.228,nominal
+pin_0_0_axle,steel,4.7,63.0,4.7,448.511,M1.6 tapped barrel
+pin_0_0_axle_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_0_0_bush_-1,al,4.6,3.96,4.6,35.923,nominal
+pin_0_0_bush_1,al,4.6,3.96,4.6,35.923,nominal
+pin_0_0_inner,al,5.0,35.16,5.0,424.989,nominal
+pin_0_1_axle,steel,4.7,63.0,4.7,448.511,M1.6 tapped barrel
+pin_0_1_axle_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_0_1_bush_-1,al,4.6,1.76,4.6,15.966,nominal
+pin_0_1_bush_1,al,4.6,1.76,4.6,15.966,nominal
+pin_0_1_inner,al,5.0,46.36,5.0,560.366,nominal
+pin_5_0_axle,steel,4.7,63.0,4.7,448.511,M1.6 tapped barrel
+pin_5_0_axle_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_5_0_bush_-1,al,4.6,1.76,4.6,15.966,nominal
+pin_5_0_bush_1,al,4.6,1.76,4.6,15.966,nominal
+pin_5_0_inner,al,5.0,46.36,5.0,560.366,nominal
+pin_5_1_axle,steel,4.7,63.0,4.7,448.511,M1.6 tapped barrel
+pin_5_1_axle_screw,steel,4.7,3.3,4.7,16.16,"custom M1.6 screw, thread simplified"
+pin_5_1_bush_-1,al,4.6,3.96,4.6,35.923,nominal
+pin_5_1_bush_1,al,4.6,3.96,4.6,35.923,nominal
+pin_5_1_inner,al,5.0,41.96,5.0,507.182,nominal
+crank_shim_-1_0,al,4.7,1.36,4.7,13.33,nominal
+crank_shim_-1_14,al,4.7,1.36,4.7,13.33,nominal
+crank_shim_1_0,al,4.7,1.36,4.7,13.33,nominal
+crank_shim_1_14,al,4.7,1.36,4.7,13.33,nominal
+crank_spacer,al,4.9,35.16,4.9,397.65,nominal
+crank_drivepin,steel,4.0,45.2,4.0,318.054,M1.6 tapped barrel
+crank_drivepin_screw,steel,4.0,3.1,4.0,10.11,"custom M1.6 screw, thread simplified"
+crank_pullpin,steel,4.0,38.2,4.0,268.574,M1.6 tapped barrel
+crank_pullpin_screw,steel,4.0,3.1,4.0,10.11,"custom M1.6 screw, thread simplified"
+base_anchor_pin,steel,3.0,57.2,3.0,367.86,nominal
+base_locknut_-1,steel,4.8,3.1,4.8,46.357,simplified fastener
+base_locknut_1,steel,4.8,3.1,4.8,46.357,simplified fastener
+fixedeye_spring_eye,black,8.0,6.0,8.0,256.307,interface envelope
+fixedeye_oil_eye,black,8.0,6.0,8.0,256.307,interface envelope
+fixedeye_sleeve_0,al,4.8,5.35,4.8,56.431,nominal
+fixedeye_sleeve_1,al,4.8,11.8,4.8,124.465,nominal
+fixedeye_sleeve_2,al,4.8,5.35,4.8,56.431,nominal
+moving_spring_eye,black,8.0,6.0,8.0,256.307,interface envelope
+moving_oil_eye,black,8.0,6.0,8.0,256.307,interface envelope
+moving_sleeve_0,al,4.8,5.35,4.8,56.431,nominal
+moving_sleeve_1,al,4.8,11.8,4.8,124.465,nominal
+moving_sleeve_2,al,4.8,5.35,4.8,56.431,nominal
+fixedeye_oil_space,steel,61.0,15.0,15.0,9551.164,interface envelope
+moving_oil_rod,al,34.0,3.5,3.5,327.118,interface envelope
+fixedeye_spring_space,gold,79.401,14.0,14.0,12222.9,interface envelope
+fixedeye_spring_neck,steel,5.0,2.8,2.8,30.788,interface envelope
+moving_spring_neck,steel,5.0,2.8,2.8,30.788,interface envelope
+base_anchor_shim_-1,al,4.8,0.5,4.8,5.274,nominal
+base_anchor_shim_1,al,4.8,0.5,4.8,5.274,nominal
+base_latch_plate,al,14.0,35.0,2.0,834.542,nominal
+base_latch_space,black,7.0,10.9,15.0,880.445,interface envelope
+head_strike_space,black,7.0,21.0,2.0,271.046,interface envelope
+base_switch_mount,al,14.0,6.0,26.0,2008.657,nominal
+base_switch_space,black,6.5,5.8,12.7,434.695,interface envelope
+base_trayfix_0,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_1,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_2,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_3,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_4,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_5,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_6,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_7,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_8,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_9,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_10,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_11,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_12,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_13,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_14,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_15,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_16,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_17,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_18,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_19,steel,5.96,5.96,10.0,65.334,simplified fastener
+base_trayfix_20,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_21,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_trayfix_22,steel,5.96,5.96,20.0,113.639,simplified fastener
+base_trayfix_23,steel,5.96,5.96,20.0,113.639,simplified fastener
+head_capfix_-1_-23,steel,3.98,3.98,8.0,20.95,simplified fastener
+head_capfix_-1_39,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_ringfix_-1_-48,steel,5.96,5.96,8.0,55.673,simplified fastener
+base_ringfix_-1_48,steel,5.96,5.96,8.0,55.673,simplified fastener
+base_latchfix_-1,steel,5.5,5.5,9.65,77.845,simplified fastener
+head_strikefix_-1,steel,1.66,1.66,5.5,11.903,simplified fastener
+case_woodfix_-1_-34,steel,6.0,6.0,12.0,60.559,simplified fastener
+case_woodfix_-1_34,steel,6.0,6.0,12.0,60.559,simplified fastener
+head_capfix_1_-23,steel,3.98,3.98,8.0,20.95,simplified fastener
+head_capfix_1_39,steel,3.98,3.98,8.0,20.95,simplified fastener
+base_ringfix_1_-48,steel,5.96,5.96,8.0,55.673,simplified fastener
+base_ringfix_1_48,steel,5.96,5.96,8.0,55.673,simplified fastener
+base_latchfix_1,steel,5.5,5.5,9.65,77.845,simplified fastener
+head_strikefix_1,steel,1.66,1.66,5.5,11.903,simplified fastener
+case_woodfix_1_-34,steel,6.0,6.0,12.0,60.559,simplified fastener
+case_woodfix_1_34,steel,6.0,6.0,12.0,60.559,simplified fastener
+base_switchfix_20.3,steel,4.6,17.6,4.6,105.474,simplified fastener
+base_switchfix_26.8,steel,4.6,17.6,4.6,105.474,simplified fastener
+shade_envelope,paper,,,,,flexible envelope

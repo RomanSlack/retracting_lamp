@@ -1,0 +1,55 @@
+ID,Group,Qty,Item,Spec in mm or purchasing notes,Part STEP stem or supplier
+1,Mechanical,22,Plain arm,2 mm 6061-T6 aluminium. Finish three Ø3.04 holes,arm_1_0_1
+2,Mechanical,2,Drive arm,2 mm 6061-T6. Four Ø3.04 holes. Extra hole 14 from pivot,arm_0_0_1
+3,Mechanical,2,Crank plate,2 mm 304 stainless. Ø3.05 bores,crank_plate_1
+4,Mechanical,2,Lower rail,4 × 15 × 80 aluminium. Three M2 taps from bottom,base_rail_1
+5,Mechanical,2,Cap rail,4 × 9 × 80 aluminium. Two M2 taps from top,head_rail_1
+6,Mechanical,32,Short joint pin,"Ø3 ground steel, length 5.96. Includes collar lands",knee_pin
+7,Mechanical,4,Through axle,"Ø3 ground steel, length 63.8. Includes collar lands",rail_pin
+8,Mechanical,72,End collar,Steel OD4.7 ID3.02 × 0.80. Two per retained pin,end_collar
+9,Mechanical,32,Joint washer,PTFE or POM OD4.7 ID3.10 × 0.20 between links,cross_1_1_shim
+10,Mechanical,1,Drive dowel,Ø3 ground steel × 45.9. Both ends flush,crank_drivepin
+11,Mechanical,1,Moving eye pin,Ø3 hardened steel × 39.1. Both ends flush,crank_pullpin
+12,Mechanical,1,Rear clevis shaft,"Ø3 grip 48.2, two male M2 × 4.5 ends. Hardened steel",base_anchor_pin
+13,Mechanical,2,Anchor nut,"M2 prevailing torque, max 4.8 swept diameter, 3.1 height",
+14,Mechanical,2,Clevis ear,6 × 20 × 39 aluminium. Pair bore to Ø3.06. Two M3 taps,base_anchor_1
+15,Mechanical,1,Tray,"3 low carbon steel. Break edges, finish and insulate wiring",case_tray
+16,Mechanical,1,Cap substrate,"4 stable birch ply or equivalent, finished 110 square",head_core
+17,Mechanical,12,Rail and switch screws,"M2 × 8 flat head 90 degrees, max Ø4.0. Six base, four top, two switch bracket",
+18,Mechanical,14,Tray screws,"M3 × 10 flat head 90 degrees, max Ø6.0. Four anchor, four ring, four press stops, two catch",
+19,Mechanical,4,Press posts,"Ø6 × 53.2, M3 bottom, tune height on dry fit",base_stop_1
+20,Mechanical,2,Catch posts,"Ø6 × 45.6 nominal, M3 both ends, adjust after latch trial",base_pillar_1
+21,Mechanical,1,Catch deck,"2 aluminium, clip window 7 × 8 R0.5, two Ø3.2",base_latch_plate
+22,Mechanical,2,Catch deck screws,"M3 × 8 low head, max Ø5.5 × 1.65 high",
+23,Mechanical,1,Shade flange,"2 aluminium, top countersinks for M3",base_ring
+24,Mechanical,4,Flange pillars,Ø6 × 41 aluminium M3 both ends,base_spacer_48_1
+25,Mechanical,4,Flange screws,"M3 × 8 flat head 90 degrees, max Ø6.0",
+26,Spacers,4,Turned sleeve,POM ID3.10 OD4.6 × length 3.8. Fit to actual stack,pin_0_0_bush_1
+27,Spacers,4,Turned sleeve,POM ID3.10 OD4.6 × length 1.6. Fit to actual stack,pin_0_1_bush_1
+28,Spacers,1,Turned sleeve,POM ID3.10 OD5 × length 35. Fit to actual stack,pin_0_0_inner
+29,Spacers,2,Turned sleeve,POM ID3.10 OD5 × length 46.2. Fit to actual stack,pin_0_1_inner
+30,Spacers,1,Turned sleeve,POM ID3.10 OD5 × length 41.8. Fit to actual stack,pin_6_1_inner
+31,Spacers,4,Turned sleeve,POM ID3.10 OD4.7 × length 1.2. Fit to actual stack,crank_shim_1_0
+32,Spacers,1,Turned sleeve,POM ID3.10 OD4.9 × length 35. Fit to actual stack,crank_spacer
+33,Spacers,4,Turned sleeve,POM ID3.10 OD4.8 × length 5.35. Fit to actual stack,fixedeye_sleeve_0
+34,Spacers,2,Turned sleeve,POM ID3.10 OD4.8 × length 11.8. Fit to actual stack,fixedeye_sleeve_1
+35,Spacers,2,Turned sleeve,POM ID3.10 OD4.8 × length 0.5. Fit to actual stack,base_anchor_shim_1
+36,Fit and test,1,Custom extension spring,"Request by force at pin centres, Ø14 max, parallel eyes Ø3.1. Require spring shop cycle and hook review",spring-RFQ.txt
+37,Fit and test,1,Oil damper candidate,"INJORA 100 mm version, 75 compressed. Remove external springs. Test body ends, eye widths and rate",https://www.injora.com/products/oil-adjustable-80-120mm-metal-shock-absorber-damper-for-1-10-rc-crawler
+38,Fit and test,1,Push latch,Sugatsune PR-4PK,https://www.sugatsune.com/non-magnetic-mini-push-latch/
+39,Fit and test,1,Wood striker,PR4PKB/STRIKE1. Verify engagement with actual hardware,https://www.sugatsune.com/pr4pkb-strike1-for-wood-pr4pkb-strike1/
+40,Fit and test,2,Striker screws,"2.5 flat wood screws, 5.5 overall. Trim and deburr to avoid cap face",
+41,Fit and test,1,Switch,Omron D2F-L-D3 normally closed circuit. Verify actual click position,https://omronfs.omron.com/en_US/ecb/products/pdf/en-d2f.pdf
+42,Fit and test,1,Switch bracket,"6 × 14 × 24 aluminium, two M2 taps, pair of horizontal slots",base_switch_mount
+43,Fit and test,2,Switch screw sets,"M2 × 16 pan, nut with locking feature and thin plain washer",
+44,Fit and test,2,COB segments,"5 V constant voltage, 8 mm wide, 10 W/m, 2700 K, 75 mm per side at marked cut pads",https://www.tayire.com/en/8mm-cob-led-strip-light
+45,Fit and test,1,Power set,"External certified regulated 5 V DC 1 A current limited USB-A supply, 2-core 24 AWG lead, cable clamp and grommet to actual jacket",
+46,Fit and test,1,Protection set,500 mA fast DC inline fuse and normally closed independent thermal switch rated for DC load. Select trip below lowest material limit with test margin,
+47,Fit and test,1,Wiring kit,"24 AWG stranded copper, insulating boots, clips, heat shrink, thermal interface tape",
+48,Fit and test,1,Shade trial,Lighting-rated translucent bellows. Verify compressed stack and force first,shade-RFQ.txt
+49,Fit and test,1,Machined body,Ash blank 360 × 124 × 64 finished. Machine from below,case_ash
+50,Fit and test,1,Cap face,"2 mm ash, match grain. Install after mechanism tuning",head_cap
+51,Fit and test,1,Dot,Ø6 × 1.1 brass,
+52,Fit and test,4,Feet,Ø14 × 2 self adhesive non-slip,
+53,Fit and test,4,Tray to shell,Ø3 × 12 countersunk wood screws. Confirm pilots on scrap,
+54,Fit and test,1,Workshop supplies,"Bonding method for pin retention, ash glue, paper trial film, fixtures and transparent test enclosure",

@@ -1,0 +1,11 @@
+Printed guide set cm3 83.73893119188293 PETG g at 1.27 106.34844261369133
+coil g, k N/mm, press N, closed N, raised N, wire stack mm 75.64354460607309 0.00995511855647982 4.8262414761814165 4.808322262779753 2.4509501886053315 32.599999999999994
+Slenderness, spring index, seat depth clearance radial, guide clearance radial 7.328767123287672 44.785276073619634 0.3850000000000051 1.736407012107497
+top group g 51.17529047851049 energy J 0.8594978582439942
+stop overlap mm 15.67142857142857 stroke per stage mm 34.32857142857143
+radial ledge clearance 0.50 mm. Worst gap with 0.15 error per opposed face 0.2
+max full lift shift for 0.15 radial error per face on 45 degree seats 2.1
+max folded radius 54.59704821007828 min shade to LED radial gap 1.009999999999998
+Minimum rigid post to sleeve clearance 0.4999999999999991
+min cap edge gap at 6 pct, matched radial, 0.50 off center 0.6954640000000027
+56 poses CacheInfo(hits=9699, misses=8501, maxsize=None, currsize=8501)

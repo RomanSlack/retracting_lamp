@@ -1,0 +1,60 @@
+ID,Group,Qty,Item,Spec in mm or purchasing notes,Part STEP stem or supplier
+1,Mechanical,22,Plain arm,2 mm 6061-T6 aluminium. Finish three Ø3.04 holes,arm_1_0_1
+2,Mechanical,2,Drive arm,2 mm 6061-T6. Four Ø3.04 bores. At 14 add Ø4.20 counterbore 0.80 deep on outboard face. Flip one part,arm_0_0_1
+3,Mechanical,1,Crank plate +Y,2 mm 304 stainless. Ø3.05 bores. At pull eye counterbore Ø4.20 × 0.90 outboard,crank_plate_1
+4,Mechanical,1,Crank plate -Y,2 mm 304 stainless. Ø3.05 bores. At pull eye counterbore Ø4.20 × 0.90 outboard,crank_plate_-1
+5,Mechanical,2,Lower rail,4 × 15 × 80 aluminium. Three M2 taps from bottom,base_rail_1
+6,Mechanical,2,Cap rail,4 × 9 × 80 aluminium. Two M2 taps from top,head_rail_1
+7,Mechanical,32,Short pivot barrel,"Steel Ø3 × grip 4.36, head Ø4.70 × 0.80, tap M1.6 × 0.35",knee_pin
+8,Mechanical,4,Rail pivot barrel,"Steel Ø3 × grip 62.20, head Ø4.70 × 0.80, tap M1.6 × 0.35",rail_pin
+9,Mechanical,36,Pivot screw,"M1.6 × 0.35, 2.50 under head, slotted head Ø4.70 × 0.80. Custom",pin_screw
+10,Mechanical,32,Joint washer,POM OD4.7 ID3.10 × 0.20 between links,cross_1_1_shim
+11,Mechanical,1,Drive barrel,"Steel Ø3 × grip 44.60, head Ø4 × 0.60, tap M1.6 × 0.35",drive_pin
+12,Mechanical,2,Drive and pull screw,"M1.6 × 0.35, 2.50 under head, slotted head Ø4 × 0.60. Custom",drive_screw
+13,Mechanical,1,Moving eye barrel,"Steel Ø3 × grip 37.60, head Ø4 × 0.60, tap M1.6 × 0.35",pull_pin
+14,Mechanical,1,Cable saddle,6061-T6 with two Ø3.3 clearances. Fit to cord sample,base_cord_lower
+15,Mechanical,1,Cable cap,6061-T6 with two M3 × 0.5 through taps. Fit to cord sample,base_cord_upper
+16,Mechanical,2,Saddle screws,"M3 × 20 flat head 90 degrees, max Ø6.0",
+17,Mechanical,1,Rear clevis shaft,"Ø3 grip 48.2, two male M2 × 4.5 ends. Hardened steel",base_anchor_pin
+18,Mechanical,2,Anchor nut,"M2 prevailing torque, max 4.8 swept diameter, 3.1 height",
+19,Mechanical,2,Clevis ear,6 × 20 × 39 aluminium. Pair bore to Ø3.06. Two M3 taps,base_anchor_1
+20,Mechanical,1,Tray,"3 low carbon steel. Break edges, finish and insulate wiring",case_tray
+21,Mechanical,1,Cap substrate,"4 stable birch ply or equivalent, finished 110 square",head_core
+22,Mechanical,12,Rail and switch screws,"M2 × 8 flat head 90 degrees, max Ø4.0. Six base, four top, two switch bracket",
+23,Mechanical,14,Tray screws,"M3 × 10 flat head 90 degrees, max Ø6.0. Four anchor, four ring, four press stops, two catch",
+24,Mechanical,4,Press posts,"6061-T6 Ø6 × 53.2, M3 bottom, tune height on dry fit",base_stop_1
+25,Mechanical,2,Catch posts,"Ø6 × 45.6 nominal, aluminium M3 both ends, adjust after latch trial",base_pillar_1
+26,Mechanical,1,Catch deck,"2 aluminium, clip window 7 × 8 R0.5, two Ø3.2",base_latch_plate
+27,Mechanical,2,Catch deck screws,"M3 × 8 low head, max Ø5.5 × 1.65 high",
+28,Mechanical,1,Shade flange,"2 aluminium, top countersinks for M3",base_ring
+29,Mechanical,4,Flange pillars,Ø6 × 41 aluminium M3 both ends,base_spacer_48_1
+30,Mechanical,4,Flange screws,"M3 × 8 flat head 90 degrees, max Ø6.0",
+31,Spacers,4,Turned sleeve,POM ID3.10 OD4.6 × length 3.8. Fit to actual stack,pin_0_0_bush_1
+32,Spacers,4,Turned sleeve,POM ID3.10 OD4.6 × length 1.6. Fit to actual stack,pin_0_1_bush_1
+33,Spacers,1,Turned sleeve,POM ID3.10 OD5 × length 35. Fit to actual stack,pin_0_0_inner
+34,Spacers,2,Turned sleeve,POM ID3.10 OD5 × length 46.2. Fit to actual stack,pin_0_1_inner
+35,Spacers,1,Turned sleeve,POM ID3.10 OD5 × length 41.8. Fit to actual stack,pin_6_1_inner
+36,Spacers,4,Turned sleeve,POM ID3.10 OD4.7 × length 1.2. Fit to actual stack,crank_shim_1_0
+37,Spacers,1,Turned sleeve,POM ID3.10 OD4.9 × length 35. Fit to actual stack,crank_spacer
+38,Spacers,4,Turned sleeve,POM ID3.10 OD4.8 × length 5.35. Fit to actual stack,fixedeye_sleeve_0
+39,Spacers,2,Turned sleeve,POM ID3.10 OD4.8 × length 11.8. Fit to actual stack,fixedeye_sleeve_1
+40,Spacers,2,Turned sleeve,POM ID3.10 OD4.8 × length 0.5. Fit to actual stack,base_anchor_shim_1
+41,Fit and test,1,Custom extension spring,"Request by force at pin centres, Ø14 max, parallel eyes Ø3.1. Require spring shop cycle and hook review",spring-RFQ.txt
+42,Fit and test,1,Oil damper candidate,"INJORA 100 mm version, 75 compressed. Remove external springs. Test body ends, eye widths and rate",https://www.injora.com/products/oil-adjustable-80-120mm-metal-shock-absorber-damper-for-1-10-rc-crawler
+43,Fit and test,1,Push latch,Sugatsune PR-4PK,https://www.sugatsune.com/non-magnetic-mini-push-latch/
+44,Fit and test,1,Wood striker,PR4PKB/STRIKE1. Verify engagement with actual hardware,https://www.sugatsune.com/pr4pkb-strike1-for-wood-pr4pkb-strike1/
+45,Fit and test,2,Striker screws,"2.5 flat wood screws, 5.5 overall. Trim and deburr to avoid cap face",
+46,Fit and test,1,Switch,Omron D2F-L-D3 normally closed circuit. Verify actual click position,https://omronfs.omron.com/en_US/ecb/products/pdf/en-d2f.pdf
+47,Fit and test,1,Switch bracket,"6 × 14 × 24 aluminium, two M2 taps, pair of horizontal slots",base_switch_mount
+48,Fit and test,2,Switch screw sets,"M2 × 16 pan, nut with locking feature and thin plain washer",
+49,Fit and test,2,COB segments,"5 V constant voltage, 8 mm wide, 10 W/m, 2700 K, 75 mm per side at marked cut pads",https://www.tayire.com/en/8mm-cob-led-strip-light
+50,Fit and test,1,Power set,"External certified regulated 5 V DC 1 A current limited USB-A supply, 2-core 24 AWG lead, grommet to actual jacket",
+51,Fit and test,1,Protection set,500 mA fast DC inline fuse and normally closed independent thermal switch rated for DC load. Select trip below lowest material limit with test margin,
+52,Fit and test,1,Wiring kit,"24 AWG stranded copper, insulating boots, clips, heat shrink, thermal interface tape",
+53,Fit and test,1,Shade trial,Lighting-rated translucent bellows. Verify compressed stack and force first,shade-RFQ.txt
+54,Fit and test,1,Machined body,Ash blank 360 × 124 × 64 finished. Machine from below,case_ash
+55,Fit and test,1,Cap face,"2 mm ash, match grain. Install after mechanism tuning",head_cap
+56,Fit and test,1,Dot,Ø6 × 1.1 brass,
+57,Fit and test,4,Feet,Ø14 × 2 self adhesive non-slip,
+58,Fit and test,4,Tray to shell,Ø3 × 12 countersunk wood screws. Confirm pilots on scrap,
+59,Fit and test,1,Workshop supplies,"Qualified screw locking method, ash glue, paper trial film, fixtures and transparent test enclosure",

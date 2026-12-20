@@ -1,0 +1,57 @@
+carving
+open 237
+closed 237
+Exposed core 189 valid solids
+Re-imported 39 individual part files
+open shade endpoint intrusions []
+closed shade endpoint intrusions []
+carving
+Lift -1.8 mm, rigid volume overlaps (mm^3) []
+Lift 0 mm, rigid volume overlaps (mm^3) []
+Lift 1 mm, rigid volume overlaps (mm^3) []
+Lift 251.6 mm, rigid volume overlaps (mm^3) []
+Lift 8.386666666666667 mm, rigid volume overlaps (mm^3) []
+Lift 16.773333333333333 mm, rigid volume overlaps (mm^3) []
+Lift 25.16 mm, rigid volume overlaps (mm^3) []
+Lift 33.54666666666667 mm, rigid volume overlaps (mm^3) []
+Lift 41.93333333333333 mm, rigid volume overlaps (mm^3) []
+Lift 50.32 mm, rigid volume overlaps (mm^3) []
+Lift 58.70666666666667 mm, rigid volume overlaps (mm^3) []
+Lift 67.09333333333333 mm, rigid volume overlaps (mm^3) []
+Lift 75.48 mm, rigid volume overlaps (mm^3) []
+Lift 83.86666666666666 mm, rigid volume overlaps (mm^3) []
+Lift 92.25333333333333 mm, rigid volume overlaps (mm^3) []
+Lift 100.64 mm, rigid volume overlaps (mm^3) []
+Lift 109.02666666666666 mm, rigid volume overlaps (mm^3) []
+Lift 117.41333333333334 mm, rigid volume overlaps (mm^3) []
+Lift 125.8 mm, rigid volume overlaps (mm^3) []
+Lift 134.18666666666667 mm, rigid volume overlaps (mm^3) []
+Lift 142.57333333333332 mm, rigid volume overlaps (mm^3) []
+Lift 150.96 mm, rigid volume overlaps (mm^3) []
+Lift 159.34666666666666 mm, rigid volume overlaps (mm^3) []
+Lift 167.73333333333332 mm, rigid volume overlaps (mm^3) []
+Lift 176.11999999999998 mm, rigid volume overlaps (mm^3) []
+Lift 184.50666666666666 mm, rigid volume overlaps (mm^3) []
+Lift 192.89333333333335 mm, rigid volume overlaps (mm^3) []
+Lift 201.28 mm, rigid volume overlaps (mm^3) []
+Lift 209.66666666666666 mm, rigid volume overlaps (mm^3) []
+Lift 218.0533333333333 mm, rigid volume overlaps (mm^3) []
+Lift 226.44 mm, rigid volume overlaps (mm^3) []
+Lift 234.82666666666668 mm, rigid volume overlaps (mm^3) []
+Lift 243.2133333333333 mm, rigid volume overlaps (mm^3) []
+Total rigid conflicts: 0
+Column minima [-1.8, 6.101247112323491, 4.013659146509184, 1.7978570941259884, 612.5448360912505, 2.9827720051019893, 264.8453523627741, 0.23716862126745566, 1.2003220051019892, 80.75418804292443, 36.89189744507065, 4.197607906213885, 15.950910043612764, 62.2]
+Column maxima [251.6, 56.12809896111547, 34.603494165163866, 29.399999817784256, 1038.056769265652, 3.1401557787283796, 417.73302839217047, 0.3027393890311047, 1.3577057787283797, 97.50008626113733, 54.4750905741942, 5.768887555663041, 21.921772711519555, 315.6]
+Nominal time 3.433172252832341
+open 237 valid solids 237
+STEP wood length / height / tabletop height 360.00000009999997 315.6 317.6
+closed 237 valid solids 237
+STEP wood length / height / tabletop height 360.00000009999997 64.0 66.0
+carving
+Equivalent rigid load g at closed and open 100.33 99.89
+[145, 0.36, 1, 1.2, 3.43]
+[145, 0.36, 0.95, 1.051, 3.91]
+[165, 0.55, 0.95, 0.665, 6.05]
+[185, 0.7, 0.95, 0.319, 11.94]
+Minimum axial separation of pull head and inner knee head planes 0.72 mm
+Drive head inset from nominal arm face 0.100 mm
