@@ -16,12 +16,12 @@ files=[p for p in base.rglob('*') if p.is_file() and '__pycache__' not in str(p)
 def package(target,assets):
  with zipfile.ZipFile(target,'w',compression=zipfile.ZIP_DEFLATED) as z:
     for p in assets:
-    if p==base/'README.md':
-        z.writestr('README.md',p.read_text().replace('../watch/', 'watch/'))
-    elif p==Path('watch/START-HERE.md'):
-        z.writestr(str(p),p.read_text().replace('../Ori-G/', '../'))
-    else:
-        z.write(p,str(p.relative_to(base) if p.is_relative_to(base) else p))
+        if p==base/'README.md':
+            z.writestr('README.md',p.read_text().replace('../watch/', 'watch/'))
+        elif p==Path('watch/START-HERE.md'):
+            z.writestr(str(p),p.read_text().replace('../Ori-G/', '../'))
+        else:
+            z.write(p,str(p.relative_to(base) if p.is_relative_to(base) else p))
  with zipfile.ZipFile(target) as z:assert z.testzip() is None
  print(target,len(assets),Path(target).stat().st_size)
 package('Ori-G-first-print.zip',[base/'print/guide-6.stl',base/'print/guide-7.stl',base/'FIRST-PRINT.md'])
